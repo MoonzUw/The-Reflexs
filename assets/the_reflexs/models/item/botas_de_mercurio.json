@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "the_reflexs:item/botas_de_mercurio"
+ }
+}

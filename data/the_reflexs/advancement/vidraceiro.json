@@ -1,0 +1,22 @@
+{
+ "parent": "the_reflexs:avesso",
+ "display": {
+  "icon": {
+   "id": "the_reflexs:lume_vitral"
+  },
+  "title": {
+   "translate": "advancement.the_reflexs.vidraceiro.title"
+  },
+  "description": {
+   "translate": "advancement.the_reflexs.vidraceiro.desc"
+  },
+  "frame": "task",
+  "announce_to_chat": true,
+  "show_toast": true
+ },
+ "criteria": {
+  "feito": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "parent": "the_reflexs:estilhaco",
+ "display": {
+  "icon": {
+   "id": "the_reflexs:lente_caleidoscopica"
+  },
+  "title": {
+   "translate": "advancement.the_reflexs.caleidoscopio.title"
+  },
+  "description": {
+   "translate": "advancement.the_reflexs.caleidoscopio.desc"
+  },
+  "frame": "challenge",
+  "announce_to_chat": true,
+  "show_toast": true
+ },
+ "criteria": {
+  "feito": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

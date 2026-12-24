@@ -1,0 +1,22 @@
+{
+ "parent": "the_reflexs:avesso",
+ "display": {
+  "icon": {
+   "id": "the_reflexs:coracao_de_narciso"
+  },
+  "title": {
+   "translate": "advancement.the_reflexs.narciso.title"
+  },
+  "description": {
+   "translate": "advancement.the_reflexs.narciso.desc"
+  },
+  "frame": "challenge",
+  "announce_to_chat": true,
+  "show_toast": true
+ },
+ "criteria": {
+  "feito": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

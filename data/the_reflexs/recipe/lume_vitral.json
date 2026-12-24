@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "LCL",
+  "CGC",
+  "LCL"
+ ],
+ "key": {
+  "L": "the_reflexs:lasca_vitral",
+  "C": "the_reflexs:chumbo_fundido",
+  "G": "minecraft:glowstone_dust"
+ },
+ "result": {
+  "id": "the_reflexs:lume_vitral",
+  "count": 2
+ }
+}

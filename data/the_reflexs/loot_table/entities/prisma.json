@@ -1,0 +1,62 @@
+{
+ "type": "minecraft:entity",
+ "random_sequence": "the_reflexs:entities/prisma",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "the_reflexs:lasca_vitral",
+     "modifier": [
+      {
+       "type": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+       }
+      },
+      {
+       "type": "minecraft:enchanted_count_increase",
+       "enchantment": "minecraft:looting",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 0,
+        "max": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "the_reflexs:estilhaco_voador",
+     "modifier": [
+      {
+       "type": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 6
+       }
+      },
+      {
+       "type": "minecraft:enchanted_count_increase",
+       "enchantment": "minecraft:looting",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 0,
+        "max": 1
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

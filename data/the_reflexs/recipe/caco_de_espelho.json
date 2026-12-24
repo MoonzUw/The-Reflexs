@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:glass",
+  "minecraft:glass",
+  "minecraft:glass",
+  "minecraft:iron_ingot"
+ ],
+ "result": {
+  "id": "the_reflexs:caco_de_espelho",
+  "count": 4
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "template": "minecraft:vindicator",
+ "width": 0.7,
+ "height": 2.3,
+ "attributes": {
+  "minecraft:max_health": 26.0,
+  "minecraft:attack_damage": 5.0,
+  "minecraft:movement_speed": 0.32,
+  "minecraft:follow_range": 28.0
+ },
+ "experience_multiplier": 1.4,
+ "sounds": {
+  "ambient": "minecraft:block.amethyst_block.chime",
+  "hurt": "minecraft:block.glass.hit",
+  "death": "minecraft:block.glass.break",
+  "voice_pitch": 0.8
+ }
+}

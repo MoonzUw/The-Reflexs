@@ -1,0 +1,22 @@
+{
+ "display": {
+  "icon": {
+   "id": "the_reflexs:diario"
+  },
+  "title": {
+   "translate": "advancement.the_reflexs.raiz.title"
+  },
+  "description": {
+   "translate": "advancement.the_reflexs.raiz.desc"
+  },
+  "frame": "task",
+  "announce_to_chat": false,
+  "show_toast": false,
+  "background": "the_reflexs:gui/fundo_conquistas"
+ },
+ "criteria": {
+  "feito": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

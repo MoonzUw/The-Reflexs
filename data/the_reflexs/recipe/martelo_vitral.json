@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "LCL",
+  "LCL",
+  " S "
+ ],
+ "key": {
+  "L": "the_reflexs:lasca_vitral",
+  "C": "the_reflexs:chumbo_fundido",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "the_reflexs:martelo_vitral",
+  "count": 1
+ }
+}

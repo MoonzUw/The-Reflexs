@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "OLO",
+  "LVL",
+  "OEO"
+ ],
+ "key": {
+  "O": "minecraft:obsidian",
+  "L": "the_reflexs:chumbo_fundido",
+  "V": "the_reflexs:lente_caleidoscopica",
+  "E": "the_reflexs:espelho_partido"
+ },
+ "result": {
+  "id": "the_reflexs:espelho_negro",
+  "count": 1
+ }
+}

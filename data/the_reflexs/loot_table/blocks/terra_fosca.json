@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:block",
+ "random_sequence": "the_reflexs:blocks/terra_fosca",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "the_reflexs:terra_fosca"
+    }
+   ],
+   "condition": {
+    "type": "minecraft:survives_explosion"
+   }
+  }
+ ]
+}

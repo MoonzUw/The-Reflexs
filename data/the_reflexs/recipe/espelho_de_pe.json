@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "CCC",
+  "CPC",
+  "CCC"
+ ],
+ "key": {
+  "C": "the_reflexs:caco_de_espelho",
+  "P": "the_reflexs:po_de_prata"
+ },
+ "result": {
+  "id": "the_reflexs:espelho_de_pe",
+  "count": 2
+ }
+}

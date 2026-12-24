@@ -1,0 +1,30 @@
+{
+ "template": "minecraft:netherite_sword",
+ "rarity": "rare",
+ "components": {
+  "minecraft:max_damage": 2600,
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:attack_damage",
+    "id": "minecraft:base_attack_damage",
+    "amount": 12,
+    "operation": "add_value",
+    "slot": "mainhand"
+   },
+   {
+    "type": "minecraft:attack_speed",
+    "id": "minecraft:base_attack_speed",
+    "amount": -2.5,
+    "operation": "add_value",
+    "slot": "mainhand"
+   }
+  ],
+  "minecraft:lore": [
+   {
+    "translate": "item.the_reflexs.pincel_do_fundo.desc",
+    "color": "gray",
+    "italic": false
+   }
+  ]
+ }
+}

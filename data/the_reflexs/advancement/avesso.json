@@ -1,0 +1,22 @@
+{
+ "parent": "the_reflexs:raiz",
+ "display": {
+  "icon": {
+   "id": "the_reflexs:espelho_de_mao"
+  },
+  "title": {
+   "translate": "advancement.the_reflexs.avesso.title"
+  },
+  "description": {
+   "translate": "advancement.the_reflexs.avesso.desc"
+  },
+  "frame": "task",
+  "announce_to_chat": true,
+  "show_toast": true
+ },
+ "criteria": {
+  "feito": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

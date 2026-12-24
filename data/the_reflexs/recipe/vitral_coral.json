@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  "the_reflexs:lasca_vitral",
+  "the_reflexs:lasca_vitral",
+  "the_reflexs:lasca_vitral",
+  "the_reflexs:lasca_vitral",
+  "minecraft:red_dye"
+ ],
+ "result": {
+  "id": "the_reflexs:vitral_coral",
+  "count": 4
+ }
+}

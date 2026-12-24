@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:block",
+ "random_sequence": "the_reflexs:blocks/espelho_de_pe",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "the_reflexs:espelho_de_pe"
+    }
+   ],
+   "condition": {
+    "type": "minecraft:survives_explosion"
+   }
+  }
+ ]
+}

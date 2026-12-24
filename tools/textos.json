@@ -1,0 +1,314 @@
+{
+"journal.title": [
+"Diário dos Reflexos",
+"Journal of Reflections"
+],
+"journal.chapter.0": [
+"I. O Avesso",
+"I. The Obverse"
+],
+"journal.chapter.1": [
+"II. Estilhaço",
+"II. The Shatter"
+],
+"journal.chapter.2": [
+"III. O Fundo",
+"III. The Deep"
+],
+"journal.chapter.3": [
+"Contratos",
+"Contracts"
+],
+"journal.claim": [
+"Receber recompensa",
+"Claim reward"
+],
+"journal.claimed": [
+"Concluída",
+"Done"
+],
+"journal.locked": [
+"Termine a missão anterior para revelar esta.",
+"Finish the previous mission to reveal this one."
+],
+"journal.unknown": [
+"? ? ?",
+"? ? ?"
+],
+"journal.reward": [
+"Recompensa",
+"Reward"
+],
+"journal.progress": [
+"Progresso",
+"Progress"
+],
+"journal.compass": [
+"Arena mais próxima",
+"Nearest arena"
+],
+"journal.compass.none": [
+"Entre num espelho para rastrear a arena.",
+"Enter a mirror to track its arena."
+],
+"journal.syncing": [
+"Lendo o outro lado…",
+"Reading the other side…"
+],
+"journal.repeat": [
+"Contrato repetível",
+"Repeatable contract"
+],
+"msg.ready": [
+"Missão cumprida: %s. Abra o diário para receber.",
+"Mission complete: %s. Open your journal to claim it."
+],
+"msg.no_reflection": [
+"Você precisa olhar para água ou para um espelho.",
+"You need to look at water or at a mirror."
+],
+"msg.fell": [
+"Você atravessou o fundo do espelho.",
+"You fell through the back of the mirror."
+],
+"msg.enter.avesso": [
+"O AVESSO",
+"THE OBVERSE"
+],
+"msg.enter.estilhaco": [
+"ESTILHAÇO",
+"THE SHATTER"
+],
+"msg.enter.fundo": [
+"O FUNDO",
+"THE DEEP"
+],
+"msg.altar.need": [
+"O altar pede: %s.",
+"The altar asks for: %s."
+],
+"msg.altar.busy": [
+"O altar já despertou alguém.",
+"The altar has already woken someone."
+],
+"msg.altar.peaceful": [
+"Nada responde no modo pacífico.",
+"Nothing answers in Peaceful."
+],
+"msg.vitreo.front": [
+"O golpe voltou! Acerte pelas costas.",
+"The blow bounced back! Strike from behind."
+],
+"msg.eco.swap": [
+"O Eco trocou de lugar com você!",
+"The Echo swapped places with you!"
+],
+"msg.narciso.wake": [
+"Narciso só vê a si mesmo. Leve-o até um espelho.",
+"Narcissus sees only himself. Lead him to a mirror."
+],
+"msg.narciso.trance": [
+"Narciso se perdeu no reflexo. Ataque!",
+"Narcissus is lost in his reflection. Strike!"
+],
+"msg.caleidoscopio.wake": [
+"Três olhos, um só verdadeiro.",
+"Three eyes, only one is real."
+],
+"msg.caleidoscopio.found": [
+"Você achou o verdadeiro! Ele caiu.",
+"You found the real one! It has fallen."
+],
+"msg.reflexo.wake": [
+"Ele faz tudo o que você faz, do outro lado.",
+"It does everything you do, on the other side."
+],
+"msg.reflexo.break": [
+"O reflexo parou de imitar você.",
+"The reflection has stopped imitating you."
+],
+"msg.glazier.hello": [
+"O Vidraceiro: Vim remendar este lugar. Leve o diário, eu pago por contrato.",
+"The Glazier: I came to mend this place. Take the journal, I pay by contract."
+],
+"msg.cooldown": [
+"Ainda recarregando: %s s",
+"Still recharging: %s s"
+],
+"msg.no_target": [
+"Nenhum alvo à frente.",
+"No target ahead."
+],
+"boss.narciso": [
+"Narciso, o Afogado em Si",
+"Narcissus, Drowned in Himself"
+],
+"boss.caleidoscopio": [
+"O Caleidoscópio",
+"The Kaleidoscope"
+],
+"boss.reflexo": [
+"O Reflexo",
+"The Reflection"
+],
+"q.espelho": [
+"O primeiro olhar",
+"The First Look"
+],
+"q.espelho.d": [
+"Junte vidro e ferro para fazer Cacos de Espelho e, com eles, um Espelho de Mão.",
+"Combine glass and iron into Mirror Shards, then craft a Hand Mirror."
+],
+"q.travessia": [
+"Travessia",
+"Crossing"
+],
+"q.travessia.d": [
+"Olhe para água e use o Espelho de Mão. Para voltar, use o espelho de novo lá dentro.",
+"Look at water and use the Hand Mirror. Use it again inside to come back."
+],
+"q.costas": [
+"Pelas costas",
+"From Behind"
+],
+"q.costas.d": [
+"Os Vítreos devolvem golpes de frente. Dê a volta e quebre cinco deles por trás.",
+"Vitreous return frontal blows. Circle around and break five of them from behind."
+],
+"q.ecos": [
+"Coro de ecos",
+"Choir of Echoes"
+],
+"q.ecos.d": [
+"Os Ecos trocam de lugar com quem os fere. Cuidado com o que está atrás deles. Cale seis.",
+"Echoes swap places with whoever hurts them. Mind what is behind them. Silence six."
+],
+"q.raposa": [
+"Focinho de prata",
+"Silver Snout"
+],
+"q.raposa.d": [
+"Raposas-Mercúrio aceitam ossos. Dome uma: ela luta ao seu lado.",
+"Quicksilver Foxes accept bones. Tame one: it will fight beside you."
+],
+"q.vidraceiro": [
+"O homem-lanterna",
+"The Lantern Man"
+],
+"q.vidraceiro.d": [
+"Um vidraceiro anda pelo Avesso com uma lanterna no lugar da cabeça. Fale com ele.",
+"A glazier wanders the Obverse with a lantern for a head. Talk to him."
+],
+"q.narciso": [
+"Afogado em si",
+"Drowned in Himself"
+],
+"q.narciso.d": [
+"Leve um Reflexo Engarrafado ao altar. De frente, Narciso quase não sente nada. Atraia-o até um dos quatro espelhos: hipnotizado, ele sofre o dobro.",
+"Bring a Bottled Reflection to the altar. Narcissus barely feels frontal hits. Lure him to one of the four mirrors: entranced, he takes double damage."
+],
+"q.estilhaco": [
+"Sete anos de azar",
+"Seven Years of Bad Luck"
+],
+"q.estilhaco.d": [
+"Faça o Espelho Partido com o Coração de Narciso e use-o em água ou espelho. Não caia nas fendas.",
+"Craft the Broken Mirror with the Heart of Narcissus and use it on water or a mirror. Do not fall in the gaps."
+],
+"q.cacos": [
+"Varrer os cacos",
+"Sweep the Shards"
+],
+"q.cacos.d": [
+"Um Caco que morre vira duas Lascas. Quebre seis Cacos.",
+"A dying Shardling becomes two Splinters. Break six Shardlings."
+],
+"q.prismas": [
+"Luz partida",
+"Split Light"
+],
+"q.prismas.d": [
+"Prismas atiram estilhaços de longe. Derrube cinco.",
+"Prisms throw shards from afar. Bring down five."
+],
+"q.janela": [
+"A janela do Vidraceiro",
+"The Glazier's Window"
+],
+"q.janela.d": [
+"O Vidraceiro quer refazer uma janela. Entregue doze Lascas de Vitral.",
+"The Glazier wants to rebuild a window. Hand in twelve Stained Splinters."
+],
+"q.caleidoscopio": [
+"Qual deles é você?",
+"Which One Is You?"
+],
+"q.caleidoscopio.d": [
+"Leve um Olho de Vitral ao altar. Dos três olhos, só um é real: as cópias são mais pálidas e quebram com um toque. Três acertos derrubam o verdadeiro.",
+"Bring a Stained Eye to the altar. Of three eyes only one is real: copies are paler and break at a touch. Three hits bring the real one down."
+],
+"q.fundo": [
+"Tinta e papel",
+"Ink and Paper"
+],
+"q.fundo.d": [
+"Faça o Espelho Negro com a Lente Caleidoscópica e desça ao Fundo.",
+"Craft the Black Mirror with the Kaleidoscope Lens and descend into the Deep."
+],
+"q.retintos": [
+"Não pisque",
+"Do Not Blink"
+],
+"q.retintos.d": [
+"Retintos só andam quando ninguém olha. Apague seis.",
+"Inkbound only move when nobody is looking. Erase six."
+],
+"q.tinteiro": [
+"Tinteiro cheio",
+"A Full Inkwell"
+],
+"q.tinteiro.d": [
+"Entregue oito Tintas Vivas. O Pincel Vermelho vai precisar delas.",
+"Hand in eight Living Inks. The Red Brush will need them."
+],
+"q.reflexo": [
+"Inteiro",
+"Whole"
+],
+"q.reflexo.d": [
+"Leve um Pincel Vermelho ao altar. Ele anda como você, espelhado pelo centro da arena: para alcançá-lo, vá até o meio. Quando parar de imitar, corra.",
+"Bring a Red Brush to the altar. It walks as you do, mirrored through the arena's center: meet it in the middle. When it stops imitating you, run."
+],
+"q.c_vitreo": [
+"Contrato: vidro velho",
+"Contract: Old Glass"
+],
+"q.c_vitreo.d": [
+"Quebre dez Vítreos para o Vidraceiro.",
+"Break ten Vitreous for the Glazier."
+],
+"q.c_caco": [
+"Contrato: varredura",
+"Contract: Clean Sweep"
+],
+"q.c_caco.d": [
+"Quebre dez Cacos para o Vidraceiro.",
+"Break ten Shardlings for the Glazier."
+],
+"q.c_retinto": [
+"Contrato: mata-borrão",
+"Contract: Blotter"
+],
+"q.c_retinto.d": [
+"Apague oito Retintos para o Vidraceiro.",
+"Erase eight Inkbound for the Glazier."
+],
+"cmd.reset": [
+"Progresso apagado.",
+"Progress erased."
+],
+"cmd.unlock": [
+"Kit de teste entregue.",
+"Test kit delivered."
+]
+}

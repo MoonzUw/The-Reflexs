@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " CC",
+  " CC",
+  "S  "
+ ],
+ "key": {
+  "C": "the_reflexs:caco_de_espelho",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "the_reflexs:espelho_de_mao",
+  "count": 1
+ }
+}

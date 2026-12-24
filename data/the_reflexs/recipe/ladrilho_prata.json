@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "RP",
+  "PR"
+ ],
+ "key": {
+  "R": "the_reflexs:rocha_cinza",
+  "P": "the_reflexs:po_de_prata"
+ },
+ "result": {
+  "id": "the_reflexs:ladrilho_prata",
+  "count": 4
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "parent": "the_reflexs:narciso",
+ "display": {
+  "icon": {
+   "id": "the_reflexs:espelho_partido"
+  },
+  "title": {
+   "translate": "advancement.the_reflexs.estilhaco.title"
+  },
+  "description": {
+   "translate": "advancement.the_reflexs.estilhaco.desc"
+  },
+  "frame": "task",
+  "announce_to_chat": true,
+  "show_toast": true
+ },
+ "criteria": {
+  "feito": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

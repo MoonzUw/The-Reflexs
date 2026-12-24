@@ -1,0 +1,15 @@
+id = "the_reflexs"
+name = "The Reflexs"
+version = "0.1.0"
+description = "Atravesse a água para três dimensões de espelho: criaturas que devolvem golpes, três chefes, missões e contratos. / Step through water into three mirror dimensions."
+authors = ["The Reflexs"]
+license = "MIT"
+# Mod nativo: o launcher compila o Rust de src/ contra a versão do jogo fixada em [native].
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[native]
+game = "26.4.1"
+horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"

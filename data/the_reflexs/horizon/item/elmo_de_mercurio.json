@@ -1,0 +1,28 @@
+{
+ "template": "minecraft:diamond_helmet",
+ "rarity": "rare",
+ "components": {
+  "minecraft:max_damage": 460,
+  "minecraft:equippable": {
+   "slot": "head",
+   "asset_id": "the_reflexs:mercurio",
+   "equip_sound": "minecraft:item.armor.equip_chain"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "the_reflexs:armor.elmo",
+    "amount": 3,
+    "operation": "add_value",
+    "slot": "head"
+   },
+   {
+    "type": "minecraft:armor_toughness",
+    "id": "the_reflexs:toughness.elmo",
+    "amount": 2.5,
+    "operation": "add_value",
+    "slot": "head"
+   }
+  ]
+ }
+}

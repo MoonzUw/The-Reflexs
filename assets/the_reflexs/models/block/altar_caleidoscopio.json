@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "the_reflexs:block/altar_caleidoscopio_top",
+  "side": "the_reflexs:block/altar_caleidoscopio_side",
+  "bottom": "the_reflexs:block/altar_caleidoscopio_side"
+ }
+}

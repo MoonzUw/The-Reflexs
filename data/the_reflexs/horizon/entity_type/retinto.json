@@ -1,0 +1,17 @@
+{
+ "template": "minecraft:creaking",
+ "width": 0.7,
+ "height": 2.7,
+ "attributes": {
+  "minecraft:max_health": 40.0,
+  "minecraft:attack_damage": 9.0,
+  "minecraft:movement_speed": 0.36
+ },
+ "experience_multiplier": 2.0,
+ "sounds": {
+  "ambient": "minecraft:entity.squid.ambient",
+  "hurt": "minecraft:entity.squid.hurt",
+  "death": "minecraft:entity.squid.death",
+  "voice_pitch": 0.5
+ }
+}

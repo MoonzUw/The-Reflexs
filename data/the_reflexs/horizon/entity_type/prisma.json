@@ -1,0 +1,16 @@
+{
+ "template": "minecraft:vex",
+ "width": 0.9,
+ "height": 1.1,
+ "attributes": {
+  "minecraft:max_health": 22.0,
+  "minecraft:attack_damage": 4.0
+ },
+ "experience_multiplier": 1.6,
+ "sounds": {
+  "ambient": "minecraft:block.amethyst_block.chime",
+  "hurt": "minecraft:block.glass.hit",
+  "death": "minecraft:block.glass.break",
+  "voice_pitch": 1.2
+ }
+}

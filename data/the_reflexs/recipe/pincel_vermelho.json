@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "  T",
+  "TF ",
+  "VT "
+ ],
+ "key": {
+  "T": "the_reflexs:tinta_viva",
+  "F": "minecraft:feather",
+  "V": "the_reflexs:vermelhao"
+ },
+ "result": {
+  "id": "the_reflexs:pincel_vermelho",
+  "count": 1
+ }
+}

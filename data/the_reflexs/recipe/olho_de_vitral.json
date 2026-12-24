@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "LCL",
+  "CPC",
+  "LCL"
+ ],
+ "key": {
+  "L": "the_reflexs:lasca_vitral",
+  "C": "the_reflexs:chumbo_fundido",
+  "P": "minecraft:ender_pearl"
+ },
+ "result": {
+  "id": "the_reflexs:olho_de_vitral",
+  "count": 1
+ }
+}

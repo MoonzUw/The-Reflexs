@@ -1,0 +1,17 @@
+{
+ "template": "minecraft:silverfish",
+ "width": 0.4,
+ "height": 0.5,
+ "attributes": {
+  "minecraft:max_health": 6.0,
+  "minecraft:attack_damage": 3.0,
+  "minecraft:movement_speed": 0.34
+ },
+ "experience_multiplier": 0.5,
+ "sounds": {
+  "ambient": "minecraft:block.amethyst_block.hit",
+  "hurt": "minecraft:block.glass.hit",
+  "death": "minecraft:block.glass.break",
+  "voice_pitch": 1.8
+ }
+}

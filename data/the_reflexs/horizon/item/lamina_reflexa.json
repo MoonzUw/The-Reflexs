@@ -1,0 +1,30 @@
+{
+ "template": "minecraft:diamond_sword",
+ "rarity": "rare",
+ "components": {
+  "minecraft:max_damage": 1600,
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:attack_damage",
+    "id": "minecraft:base_attack_damage",
+    "amount": 7,
+    "operation": "add_value",
+    "slot": "mainhand"
+   },
+   {
+    "type": "minecraft:attack_speed",
+    "id": "minecraft:base_attack_speed",
+    "amount": -2.3,
+    "operation": "add_value",
+    "slot": "mainhand"
+   }
+  ],
+  "minecraft:lore": [
+   {
+    "translate": "item.the_reflexs.lamina_reflexa.desc",
+    "color": "gray",
+    "italic": false
+   }
+  ]
+ }
+}

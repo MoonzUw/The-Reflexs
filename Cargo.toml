@@ -1,0 +1,10 @@
+[package]
+name = "mod-the_reflexs"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "The Reflexs: dimensões de espelho, criaturas, chefes e missões para Horizon."
+
+[dependencies]
+# O SDK da versão fixada, baixado para .horizon/sdk/ por qualquer comando `cargo horizon-mod`.
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }

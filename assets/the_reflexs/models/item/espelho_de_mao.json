@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "the_reflexs:item/espelho_de_mao"
+ }
+}

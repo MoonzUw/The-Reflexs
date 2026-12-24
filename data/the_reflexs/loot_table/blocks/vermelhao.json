@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:block",
+ "random_sequence": "the_reflexs:blocks/vermelhao",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "the_reflexs:vermelhao"
+    }
+   ],
+   "condition": {
+    "type": "minecraft:survives_explosion"
+   }
+  }
+ ]
+}

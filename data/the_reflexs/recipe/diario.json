@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:book",
+  "the_reflexs:caco_de_espelho"
+ ],
+ "result": {
+  "id": "the_reflexs:diario",
+  "count": 1
+ }
+}

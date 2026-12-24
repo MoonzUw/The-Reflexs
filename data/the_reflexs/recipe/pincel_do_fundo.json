@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  " TR",
+  " PT",
+  "S  "
+ ],
+ "key": {
+  "T": "the_reflexs:tinta_viva",
+  "R": "the_reflexs:rosto_do_reflexo",
+  "P": "the_reflexs:pincel_vermelho",
+  "S": "the_reflexs:vermelhao"
+ },
+ "result": {
+  "id": "the_reflexs:pincel_do_fundo",
+  "count": 1
+ }
+}

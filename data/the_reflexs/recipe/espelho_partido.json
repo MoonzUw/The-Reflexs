@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "ACA",
+  "CHC",
+  "AEA"
+ ],
+ "key": {
+  "A": "minecraft:amethyst_shard",
+  "C": "the_reflexs:caco_de_espelho",
+  "H": "the_reflexs:coracao_de_narciso",
+  "E": "the_reflexs:espelho_de_mao"
+ },
+ "result": {
+  "id": "the_reflexs:espelho_partido",
+  "count": 1
+ }
+}

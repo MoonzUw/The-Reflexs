@@ -1,0 +1,14 @@
+{
+ "template": "minecraft:stick",
+ "max_stack_size": 1,
+ "rarity": "rare",
+ "components": {
+  "minecraft:lore": [
+   {
+    "translate": "item.the_reflexs.espelho_partido.desc",
+    "color": "gray",
+    "italic": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "parent": "the_reflexs:avesso",
+ "display": {
+  "icon": {
+   "id": "the_reflexs:gota_de_mercurio"
+  },
+  "title": {
+   "translate": "advancement.the_reflexs.raposa.title"
+  },
+  "description": {
+   "translate": "advancement.the_reflexs.raposa.desc"
+  },
+  "frame": "task",
+  "announce_to_chat": true,
+  "show_toast": true
+ },
+ "criteria": {
+  "feito": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

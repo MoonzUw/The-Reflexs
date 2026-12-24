@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "the_reflexs:block/tronco_ambar_top",
+  "side": "the_reflexs:block/tronco_ambar"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "template": "minecraft:diamond_leggings",
+ "rarity": "rare",
+ "components": {
+  "minecraft:max_damage": 620,
+  "minecraft:equippable": {
+   "slot": "legs",
+   "asset_id": "the_reflexs:mercurio",
+   "equip_sound": "minecraft:item.armor.equip_chain"
+  },
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:armor",
+    "id": "the_reflexs:armor.calcas",
+    "amount": 6,
+    "operation": "add_value",
+    "slot": "legs"
+   },
+   {
+    "type": "minecraft:armor_toughness",
+    "id": "the_reflexs:toughness.calcas",
+    "amount": 2.5,
+    "operation": "add_value",
+    "slot": "legs"
+   }
+  ]
+ }
+}

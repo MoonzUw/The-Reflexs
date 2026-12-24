@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "the_reflexs:caco_de_espelho",
+  "the_reflexs:lasca_vitral"
+ ],
+ "result": {
+  "id": "the_reflexs:estilhaco_voador",
+  "count": 8
+ }
+}

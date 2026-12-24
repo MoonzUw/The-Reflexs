@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:block",
+ "random_sequence": "the_reflexs:blocks/folha_vitral",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "the_reflexs:seiva_ambar",
+     "condition": {
+      "type": "minecraft:random_chance",
+      "chance": 0.12
+     }
+    }
+   ],
+   "condition": {
+    "type": "minecraft:survives_explosion"
+   }
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:glass_bottle",
+  "the_reflexs:caco_de_espelho",
+  "the_reflexs:caco_de_espelho",
+  "the_reflexs:caco_de_espelho",
+  "the_reflexs:caco_de_espelho",
+  "the_reflexs:gota_de_mercurio",
+  "the_reflexs:gota_de_mercurio",
+  "the_reflexs:seiva_ambar"
+ ],
+ "result": {
+  "id": "the_reflexs:reflexo_engarrafado",
+  "count": 1
+ }
+}

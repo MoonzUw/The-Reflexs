@@ -1,0 +1,37 @@
+{
+ "criteria": {
+  "entrou": {
+   "trigger": "minecraft:tick"
+  }
+ },
+ "rewards": {
+  "recipes": [
+   "the_reflexs:botas_de_mercurio",
+   "the_reflexs:caco_de_espelho",
+   "the_reflexs:calcas_de_mercurio",
+   "the_reflexs:chumbo",
+   "the_reflexs:diario",
+   "the_reflexs:elmo_de_mercurio",
+   "the_reflexs:espelho_de_mao",
+   "the_reflexs:espelho_de_pe",
+   "the_reflexs:espelho_negro",
+   "the_reflexs:espelho_partido",
+   "the_reflexs:estilhaco_voador",
+   "the_reflexs:ladrilho_prata",
+   "the_reflexs:lamina_reflexa",
+   "the_reflexs:lume_vitral",
+   "the_reflexs:martelo_vitral",
+   "the_reflexs:olho_de_vitral",
+   "the_reflexs:peitoral_de_mercurio",
+   "the_reflexs:pincel_do_fundo",
+   "the_reflexs:pincel_vermelho",
+   "the_reflexs:reflexo_engarrafado",
+   "the_reflexs:tabuas_de_ambar",
+   "the_reflexs:vermelhao",
+   "the_reflexs:vitral_cobalto",
+   "the_reflexs:vitral_coral",
+   "the_reflexs:vitral_leite",
+   "the_reflexs:vitral_mel"
+  ]
+ }
+}

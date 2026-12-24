@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "G G",
+  "GCG",
+  "GGG"
+ ],
+ "key": {
+  "G": "the_reflexs:gota_de_mercurio",
+  "C": "the_reflexs:seiva_ambar"
+ },
+ "result": {
+  "id": "the_reflexs:peitoral_de_mercurio",
+  "count": 1
+ }
+}

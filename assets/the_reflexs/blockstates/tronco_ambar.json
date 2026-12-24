@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "the_reflexs:block/tronco_ambar"
+  },
+  "axis=z": {
+   "model": "the_reflexs:block/tronco_ambar",
+   "x": 90
+  },
+  "axis=x": {
+   "model": "the_reflexs:block/tronco_ambar",
+   "x": 90,
+   "y": 90
+  }
+ }
+}

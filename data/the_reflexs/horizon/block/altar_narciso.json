@@ -1,0 +1,11 @@
+{
+ "template": "minecraft:stone",
+ "properties": {
+  "hardness": -1.0,
+  "explosion_resistance": 3600000.0,
+  "light": 10
+ },
+ "components": {
+  "minecraft:rarity": "epic"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "template": "minecraft:stick",
+ "max_stack_size": 16,
+ "rarity": "rare",
+ "components": {
+  "minecraft:enchantment_glint_override": true,
+  "minecraft:lore": [
+   {
+    "translate": "item.the_reflexs.olho_de_vitral.desc",
+    "color": "gray",
+    "italic": false
+   }
+  ]
+ }
+}

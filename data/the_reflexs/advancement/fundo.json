@@ -1,0 +1,22 @@
+{
+ "parent": "the_reflexs:caleidoscopio",
+ "display": {
+  "icon": {
+   "id": "the_reflexs:espelho_negro"
+  },
+  "title": {
+   "translate": "advancement.the_reflexs.fundo.title"
+  },
+  "description": {
+   "translate": "advancement.the_reflexs.fundo.desc"
+  },
+  "frame": "task",
+  "announce_to_chat": true,
+  "show_toast": true
+ },
+ "criteria": {
+  "feito": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

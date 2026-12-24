@@ -1,0 +1,9 @@
+{
+ "template": "minecraft:orange_stained_glass",
+ "properties": {
+  "hardness": 0.6,
+  "explosion_resistance": 0.6,
+  "sounds": "minecraft:glass",
+  "light": 5
+ }
+}

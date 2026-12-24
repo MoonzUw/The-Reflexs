@@ -1,0 +1,19 @@
+{
+ "template": "minecraft:vindicator",
+ "width": 0.6,
+ "height": 1.95,
+ "attributes": {
+  "minecraft:max_health": 420.0,
+  "minecraft:attack_damage": 10.0,
+  "minecraft:movement_speed": 0.36,
+  "minecraft:knockback_resistance": 0.8,
+  "minecraft:follow_range": 64.0
+ },
+ "experience_multiplier": 60.0,
+ "sounds": {
+  "ambient": "none",
+  "hurt": "minecraft:entity.player.hurt",
+  "death": "minecraft:entity.player.death",
+  "voice_pitch": 0.7
+ }
+}

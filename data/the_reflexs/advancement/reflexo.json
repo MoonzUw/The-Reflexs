@@ -1,0 +1,22 @@
+{
+ "parent": "the_reflexs:fundo",
+ "display": {
+  "icon": {
+   "id": "the_reflexs:rosto_do_reflexo"
+  },
+  "title": {
+   "translate": "advancement.the_reflexs.reflexo.title"
+  },
+  "description": {
+   "translate": "advancement.the_reflexs.reflexo.desc"
+  },
+  "frame": "challenge",
+  "announce_to_chat": true,
+  "show_toast": true
+ },
+ "criteria": {
+  "feito": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}
