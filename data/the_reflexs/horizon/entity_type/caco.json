@@ -1,7 +1,5 @@
 {
  "template": "minecraft:spider",
- "width": 1.2,
- "height": 0.9,
  "attributes": {
   "minecraft:max_health": 30.0,
   "minecraft:attack_damage": 6.0,
